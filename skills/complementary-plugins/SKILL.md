@@ -38,7 +38,7 @@ Marketplace `danielrosehill` is `danielrosehill/Claude-Code-Plugins`
 | `stack-evaluator` | `claude plugins install stack-evaluator@danielrosehill` | Review a repo's technology stack and propose revisions |
 | `kaizen` | `claude plugins install kaizen@danielrosehill` | Incremental improvement of a mature codebase, one atomic commit at a time |
 | `session-hopper` | `claude plugins install session-hopper@danielrosehill` | Hand over and resume between agent sessions |
-| `skill-or-not` | `claude plugins install skill-or-not@danielrosehill` | Before a task: should this become a skill? |
+| `skill-genie` | `claude plugins install skill-genie@danielrosehill` | Proactive skill development: should this become a skill, and in what order with the task? |
 | `brainstorm-solutions` | `claude plugins install brainstorm-solutions@danielrosehill` | Stuck on a blocker: capture it and research solutions |
 | Document-As-You-Go | from [danielrosehill/Document-As-You-Go](https://github.com/danielrosehill/Document-As-You-Go) | Agents record what they reverse-engineer as they go |
 
