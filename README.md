@@ -8,7 +8,7 @@ skills work in an Android app, a Linux tool, a web app or a CLI. Scope and the t
 
 | Skill | What it does |
 | --- | --- |
-| `ui-review` | "Look at what we have and review it": the agent captures the running UI screen by screen (via the platform's route, e.g. `kde-agent-workspace` on KDE Wayland), reviews it for a focus (simplify, consistency, layout, copy, accessibility, first run), proposes changes, and builds what you pick. |
+| `ui-review` | "Look at what we have and review it": the agent captures the running UI screen by screen (via the platform's route, e.g. `kde-plasma` on KDE Wayland), reviews it for a focus (simplify, consistency, layout, copy, accessibility, first run), proposes changes, and builds what you pick. |
 | `ui-friction` | You describe a UI friction point; the agent proposes 3–5 distinct resolutions with effort and trade-offs, waits for your pick, then builds it. |
 | `voice-intake` | First step for a development voice note: fetches it from your saved location, a path or a Drive link, transcribes it, files the raw and lightly cleaned transcript in the repo, then hands off (usually to flow-control's `capture`). Remembers where you keep notes and how to transcribe, in the plugin's user-data folder (`config.json`, key `voice_intake`). |
 | `screenshot-steering` | You share screenshots (pasted, paths, or a Google Photos album by name, fetched in the browser) to show what's wrong, what's fixed, or how the app looks on your device now. The agent says what each shows and where it lives in the code, then fixes or hands off. |

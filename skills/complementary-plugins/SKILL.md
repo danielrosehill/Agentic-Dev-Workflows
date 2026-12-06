@@ -27,10 +27,9 @@ Marketplace `danielrosehill` is `danielrosehill/Claude-Code-Plugins`
 | Plugin | Install | For |
 | --- | --- | --- |
 | Android skills (Google, official) | from [android/skills](https://github.com/android/skills) | Android: `android` CLI, SDK, emulator, install and run APKs, screenshots, layout dumps |
-| `linux-packaging` | `claude plugins install linux-packaging@danielrosehill` | Linux: .deb and other package builds and publishing |
-| `kde-agent-workspace` | `claude plugins install kde-agent-workspace@danielrosehill` | KDE Plasma (Wayland): run, drive and screenshot a GUI app on the agent's own desktop; the capture route for `ui-review` |
-| `kde-plasma` | `claude plugins install kde-plasma@danielrosehill` | KDE Plasma widgets: scaffold, debug, package |
-| `userscript-development` | `claude plugins install userscript-development@danielrosehill` | Browser userscripts |
+| `linux-system-optimisation` | `claude plugins install linux-system-optimisation@danielrosehill` | Linux: .deb and other package builds and publishing (plus debugging and tuning) |
+| `kde-plasma` | `claude plugins install kde-plasma@danielrosehill` | KDE Plasma (Wayland): run, drive and screenshot a GUI app on the agent's own desktop (the capture route for `ui-review`); widgets: scaffold, debug, package |
+| `user-scripts` | `claude plugins install user-scripts@danielrosehill` | Browser userscripts |
 | `dev-tools` | `claude plugins install dev-tools@danielrosehill` | Scaffold repos, multi-agent QA review (incl. a UX-friction audit agent), templatize |
 | `spec-starter` | `claude plugins install spec-starter@danielrosehill` | Spec-driven start: free-form description → spec, context files, decision records |
 | `dev-project-docs` | `claude plugins install dev-project-docs@danielrosehill` | Debug retrospectives, decision log and lean plans in the repo |
